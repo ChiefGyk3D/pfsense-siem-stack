@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/bash-ci.yml@82443f4b25cf573d140dcfd6e0128feebe10a41d # v1.43.0
+    uses: ChiefGyk3D/git-your-ship-together/.github/workflows/bash-ci.yml@b277b4832b81bd8c89caeb060c529d5f9bcf8ef0 # v1.44.0
     permissions:
       contents: read
       pull-requests: read
